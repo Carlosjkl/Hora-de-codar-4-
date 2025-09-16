@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let estudantes = [];
+        let name;
+
+        while (true) {
+            name = prompt('Digite o nome do estudante')
+
+            if (name === 'PARE' || name === null) {
+                break;
+            }
+
+            alert('Lista de compras finalizada');
+            estudantes.push(name);
+        }
+
+        alert(estudantes);
+    </script>
+</body>
+
+</html>
